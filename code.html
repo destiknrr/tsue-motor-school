@@ -1,0 +1,368 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-dim": "#70030f",
+                    "on-tertiary": "#fff6fd",
+                    "on-secondary": "#fff7f6",
+                    "on-primary-container": "#005950",
+                    "error": "#ac3434",
+                    "on-primary-fixed": "#00443d",
+                    "secondary-dim": "#943219",
+                    "inverse-on-surface": "#9c9d9e",
+                    "surface-variant": "#dfe3e5",
+                    "surface": "#f9f9fa",
+                    "primary-dim": "#005e54",
+                    "tertiary": "#6b5878",
+                    "primary-fixed-dim": "#78e1d1",
+                    "on-background": "#2f3335",
+                    "on-secondary-fixed": "#791e07",
+                    "surface-bright": "#f9f9fa",
+                    "secondary-container": "#ffdad2",
+                    "secondary": "#a43e24",
+                    "outline": "#777b7d",
+                    "on-tertiary-fixed": "#453351",
+                    "inverse-surface": "#0c0f0f",
+                    "on-tertiary-container": "#584565",
+                    "on-error": "#fff7f6",
+                    "primary": "#006b61",
+                    "on-surface-variant": "#5b6062",
+                    "on-surface": "#2f3335",
+                    "on-primary": "#e2fff8",
+                    "surface-container-highest": "#dfe3e5",
+                    "background": "#f9f9fa",
+                    "on-primary-fixed-variant": "#006359",
+                    "surface-container-high": "#e6e8ea",
+                    "secondary-fixed-dim": "#ffc8ba",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-dim": "#d6dbdd",
+                    "tertiary-dim": "#5f4c6c",
+                    "inverse-primary": "#8ff8e7",
+                    "error-container": "#f56965",
+                    "surface-tint": "#006b61",
+                    "on-tertiary-fixed-variant": "#624f6f",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ebd1f8",
+                    "outline-variant": "#afb2b4",
+                    "secondary-fixed": "#ffdad2",
+                    "tertiary-fixed-dim": "#dcc3ea",
+                    "tertiary-container": "#ebd1f8",
+                    "on-error-container": "#65000b",
+                    "primary-fixed": "#86efdf",
+                    "on-secondary-fixed-variant": "#9f3a21",
+                    "surface-container": "#eceeef",
+                    "primary-container": "#86efdf",
+                    "on-secondary-container": "#923118"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(249, 249, 250, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center px-12 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold text-teal-700 dark:text-teal-400 tracking-tight" style="">Tsue Motor School</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-sm font-semibold tracking-wider text-teal-800 dark:text-teal-300 border-b-2 border-teal-500/40 pb-1" href="#" style="">Programs</a>
+<a class="text-sm font-semibold tracking-wider text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300" href="#" style="">Instructors</a>
+<a class="text-sm font-semibold tracking-wider text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300" href="#" style="">Schedule</a>
+<a class="text-sm font-semibold tracking-wider text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300" href="#" style="">Gallery</a>
+<a class="text-sm font-semibold tracking-wider text-slate-600 dark:text-slate-400 hover:text-teal-600 transition-colors duration-300" href="#" style="">Safety</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary px-8 py-3 rounded-full font-bold shadow-lg hover:scale-95 transition-transform active:duration-150" style="">
+                Join the Tribe
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface">
+<div class="max-w-screen-2xl mx-auto px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="z-10 space-y-8">
+<span class="inline-block px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold tracking-[0.05em] uppercase" style="">
+                    Pioneer for Women Riders
+                </span>
+<h1 class="text-6xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight" style="">
+                    Jadilah Pengendara <span class="text-primary italic" style="">Tangguh</span> &amp; <span class="text-primary" style="">Percaya Diri</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-xl leading-relaxed" style="">
+                    Memberdayakan perempuan melalui keahlian berkendara yang presisi. Belajar dengan instruktur profesional dalam lingkungan yang aman dan mendukung.
+                </p>
+<div class="flex gap-4 pt-4">
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary px-10 py-4 rounded-full font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all" style="">
+                        Mulai Belajar Sekarang
+                    </button>
+<button class="flex items-center gap-2 text-primary font-bold px-8 py-4" style="">
+<span class="material-symbols-outlined" data-icon="play_circle" style="">play_circle</span>
+                        Lihat Program Kami
+                    </button>
+</div>
+</div>
+<div class="relative lg:h-[819px] flex items-center justify-center">
+<div class="absolute -right-20 w-[120%] h-[120%] bg-primary/5 rounded-full blur-3xl"></div>
+<div class="relative w-full h-full rounded-[2.5rem] overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="confident woman in premium riding gear sitting on a modern motorcycle in a scenic sunset coastal road setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGcffSoUdWVfN6rjgPXYdE90Ykr6gVXuxnvLeDKPBu1iUoEs45NUqnyjAHWeeZL7U8TDnk_F_Dv5IzbxxK4mwo5K-pIYYqC9uloXb_NvmV0PP9KEMbhitCWGQoRk-IHSOpQ1xRAStGmVDht_Tefc-7QgyTLMZ4soi9ZExRiBuzIoBg8myBem_amUNIgw0ytC8XBm8HCX_eV7WXflWRyaBjcKozQQmoSnZfXayZrF3prQHHTMj0a-fyUxC-n_wbf-VYs_qd8Me4og" style="">
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Why Choose Us -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-12">
+<div class="text-center mb-20 space-y-4">
+<h2 class="text-4xl font-bold tracking-tight" style="">Mengapa Belajar Bersama Tsue?</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="woman" style="">woman</span>
+</div>
+<h3 class="text-xl font-bold" style="">Female Instructors</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Instruktur wanita bersertifikat yang memahami kebutuhan dan kenyamanan belajar Anda.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="motorcycle" style="">motorcycle</span>
+</div>
+<h3 class="text-xl font-bold" style="">Motorcycles Provided</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Kami menyediakan unit motor&nbsp; yang terawat dan mudah untuk dipelajari.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-tertiary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="calendar_month" style="">calendar_month</span>
+</div>
+<h3 class="text-xl font-bold" style="">Flexible Schedule</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Tentukan waktu latihan sesuai kesibukan Anda, tersedia sesi pagi hingga sore.</p>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest p-10 rounded-xl space-y-6 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified" style="">verified</span>
+</div>
+<h3 class="text-xl font-bold" style="">Garansi Sampai Bisa</h3>
+<p class="text-on-surface-variant leading-relaxed" style="">Komitmen kami adalah memastikan Anda mahir dan percaya diri di jalan raya.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Programs / Pricing -->
+<section class="py-32 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="space-y-4">
+<span class="text-primary font-bold tracking-widest uppercase text-sm" style="">Program Pelatihan</span>
+<h2 class="text-5xl font-bold tracking-tight" style="">Pilih Program Anda</h2>
+</div>
+<p class="max-w-md text-on-surface-variant leading-relaxed" style="">
+                    Tersedia berbagai level pelatihan yang dirancang khusus untuk meningkatkan kemampuan berkendara Anda secara bertahap dan sistematis.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Basic Card -->
+<div class="bg-surface-container-lowest rounded-xl p-10 flex flex-col border border-outline-variant/15 hover:shadow-xl transition-all group">
+<div class="mb-8">
+<h3 class="text-2xl font-bold mb-2" style="">Basic Rider</h3>
+<p class="text-on-surface-variant" style="">Untuk pemula total</p>
+</div>
+<div class="text-4xl font-extrabold mb-8 text-primary" style="">Rp 150k <span class="text-sm font-normal text-on-surface-variant" style="">/ paket</span></div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">4 Sesi Pertemuan</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">Pengenalan Dasar Motor</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">Keseimbangan&nbsp;</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded-full border-2 border-primary text-primary font-bold group-hover:bg-primary group-hover:text-on-primary transition-all" style="">Pilih Paket</button>
+</div>
+<!-- Intermediate Card -->
+<div class="bg-primary text-on-primary rounded-xl p-10 flex flex-col shadow-2xl relative overflow-hidden transform scale-105 z-10">
+<div class="absolute top-6 right-6 px-3 py-1 bg-secondary text-on-secondary rounded-full text-xs font-bold uppercase tracking-wider" style="">Populer</div>
+<div class="mb-8">
+<h3 class="text-2xl font-bold mb-2" style="">Intermediate</h3>
+<p class="text-on-primary/80" style="">Memperdalam teknik</p>
+</div>
+<div class="text-4xl font-extrabold mb-8" style="">Rp 300k <span class="text-sm font-normal text-on-primary/70" style="">/ paket</span></div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="check_circle" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="" style="">8 Sesi Pertemuan</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="check_circle" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="" style="">Teknik Pengereman Darurat</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="check_circle" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="" style="">Riding di Lalu Lintas Padat</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="" style=""><br></span>
+</li>
+</ul>
+<button class="w-full py-4 rounded-full bg-white text-primary font-bold shadow-lg hover:bg-surface-container-low transition-colors" style="">Pilih Paket</button>
+</div>
+<!-- Advanced Card -->
+<div class="bg-surface-container-lowest rounded-xl p-10 flex flex-col border border-outline-variant/15 hover:shadow-xl transition-all group">
+<div class="mb-8">
+<h3 class="text-2xl font-bold mb-2" style="">Advanced Pro</h3>
+<p class="text-on-surface-variant" style="">Keahlian tingkat tinggi</p>
+</div>
+<div class="text-4xl font-extrabold mb-8 text-primary" style="">Rp 450k <span class="text-sm font-normal text-on-surface-variant" style="">/ paket</span></div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">12 Sesi Intensif</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">Cornering &amp; High Speed Control</span>
+</li>
+<li class="flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle" style="">check_circle</span>
+<span class="" style="">Simulasi Touring Luar Kota</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded-full border-2 border-primary text-primary font-bold group-hover:bg-primary group-hover:text-on-primary transition-all" style="">Pilih Paket</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Form Section -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-12">
+<div class="bg-surface-container-lowest rounded-[3rem] overflow-hidden flex flex-col lg:flex-row shadow-xl border border-outline-variant/10">
+<div class="lg:w-1/2 p-16 bg-primary text-on-primary space-y-12">
+<div class="space-y-6">
+<h2 class="text-5xl font-bold leading-tight" style="">Siap Untuk Mulai Berkendara?</h2>
+<p class="text-xl text-on-primary/80" style="">Tinggalkan pesan Anda, tim kami akan segera menghubungi untuk konsultasi program yang tepat.</p>
+</div>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="call" style="">call</span>
+</div>
+<div>
+<p class="text-sm opacity-70" style="">Telepon / WhatsApp</p>
+<p class="text-xl font-bold" style="">+62 851-5771-1843</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="mail" style="">mail</span>
+</div>
+<div>
+<p class="text-sm opacity-70" style="">Email Kami</p>
+<p class="text-xl font-bold" style="">hello@tsuemotor.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="location_on" style="">location_on</span>
+</div>
+<div>
+<p class="text-sm opacity-70" style="">Lokasi Training</p>
+<p class="text-xl font-bold" style="">Kota Tasikmalaya, Indonesia</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 p-16 bg-surface-container-lowest">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Nama Lengkap</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary outline-none" placeholder="Masukkan nama" type="text">
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Email</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary outline-none" placeholder="alamat@email.com" type="email">
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Pilih Program</label>
+<select class="w-full px-6 py-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary outline-none appearance-none">
+<option>Basic Rider</option>
+<option>Intermediate</option>
+<option>Advanced Pro</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant uppercase tracking-wider" style="">Pesan</label>
+<textarea class="w-full px-6 py-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary outline-none" placeholder="Apa yang ingin Anda pelajari?" rows="4"></textarea>
+</div>
+<button class="w-full py-5 bg-primary text-on-primary rounded-full font-bold text-lg shadow-xl hover:bg-primary-dim transition-all" style="" type="submit">Kirim Permintaan</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-16 px-12 border-t border-slate-200/15">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="space-y-4 text-center md:text-left">
+<div class="text-lg font-bold text-teal-800 dark:text-teal-300" style="">Tsue Motor School</div>
+<p class="text-xs font-medium uppercase tracking-[0.05em] text-slate-500 dark:text-slate-500 max-w-xs" style="">© 2026 Tsue Motor School.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-xs font-medium uppercase tracking-[0.05em] text-slate-500 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-400 transition-all opacity-80 hover:opacity-100" href="#" style="">Terms of Service</a>
+<a class="text-xs font-medium uppercase tracking-[0.05em] text-slate-500 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-400 transition-all opacity-80 hover:opacity-100" href="#" style="">Privacy Policy</a>
+<a class="text-xs font-medium uppercase tracking-[0.05em] text-slate-500 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-400 transition-all opacity-80 hover:opacity-100" href="#" style="">Contact Us</a>
+<a class="text-xs font-medium uppercase tracking-[0.05em] text-slate-500 dark:text-slate-500 hover:text-teal-600 dark:hover:text-teal-400 transition-all opacity-80 hover:opacity-100" href="#" style="">Careers</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-teal-700 dark:text-teal-400 cursor-pointer hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="share" style="">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-teal-700 dark:text-teal-400 cursor-pointer hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="camera" style="">camera</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
